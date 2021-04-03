@@ -1,7 +1,7 @@
 # Clima React
 
 Clima hecha con `React` y `CSS` para el diseño de la página
-##
+###
 Enlace a la página [Clima React](https://elclima.netlify.app/)
 
 ## Configuración
